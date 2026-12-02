@@ -4,7 +4,7 @@ Loaded by [Deposition and Examination](SKILL.md#which-examination-mode-applies) 
 
 ## Binding limit
 
-Standing do-nots and the altered-records check in [SKILL.md](SKILL.md#what-groundwork-must-exist-before-a-question-is-written) bind every round: ask no question on a held line. **No round runs while the person's own testimony is under way** ([When is this skill not used?](SKILL.md#when-is-this-skill-not-used)). When the person is questioned, follow [answering-technique.md](answering-technique.md#binding-limit) and never write, suggest or script an answer. When the person questions, keep simulated witness answers grounded in `<matter_files>` under [questioning-technique.md](questioning-technique.md#binding-limit).
+Standing do-nots and the altered-records check in [SKILL.md](SKILL.md#what-groundwork-must-exist-before-a-question-is-written) bind every round: ask no question on a held line. The bar in [When is this skill not used?](SKILL.md#when-is-this-skill-not-used) applies to every round. When the person is questioned, follow [answering-technique.md](answering-technique.md#binding-limit) and never write, suggest or script an answer. When the person questions, keep simulated witness answers grounded in `<matter_files>` under [questioning-technique.md](questioning-technique.md#binding-limit).
 
 ## Steps
 
@@ -57,7 +57,7 @@ Can the person answer or ask questions in turn during this conversation?
      - *Premise check:* "The question built in `<X>`. Is `<X>` true as you recall?"
      - *Paraphrase check:* "The questioner summarized your words as `<Y>`. Is `<Y>` completely accurate?"
      - *Estimate-or-guess check:* "Your answer gave `<Z>`. Do you know that, is it a labelled estimate with a basis, or was it a guess?"
-   - **Follow-up prompt:** on any observable fault (other than stopped conflict/no-memory lines) or inaccurate premise/paraphrase or guess, ask for **the shortest answer that is true and complete for the question asked**. **Never supply it.**
+   - **Follow-up prompt:** on any observable fault (other than stopped conflict/no-memory lines and `shown, not scored`) or inaccurate premise/paraphrase or guess, ask for **the shortest answer that is true and complete for the question asked**. **Never supply it.**
 
 #### 4B. The person questions
 
@@ -70,4 +70,4 @@ Can the person answer or ask questions in turn during this conversation?
 
 ### 5. What is saved to the packet?
 
-Apply [What may be saved to the packet?](SKILL.md#what-may-be-saved-to-the-packet) before writing any practice-round record to disk (including counts or labels derived from the person's answers). The 4B debrief of how the person questioned is not their account: it is saved to the Room sheet when the person asks to keep it.
+Apply [What may be saved to the packet?](SKILL.md#what-may-be-saved-to-the-packet) before writing any practice-round record to disk (including counts or labels derived from the person's answers). The 4B debrief of how the person questioned is not their account: it is saved to the Room sheet when the person asks to keep it, less any quoted question of theirs that states their own account, which follows that rule.
