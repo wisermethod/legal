@@ -28,7 +28,7 @@ Any pins from a prerequisite packet dated earlier than the run date are `carried
 
 Can the person answer or ask questions in turn during this conversation?
 
-- **Yes (interactive).** Run step 4A or 4B below, then apply step 5.
+- **Yes (interactive).** Run step 4A or 4B below, then apply step 5; anything kept goes to the Preparation sheet (4A) or the Room sheet (4B).
 - **No (non-interactive).** Place in the front sheet of the packet, then apply step 5:
   - **The person is questioned (Preparation sheet):** record-pinned questions from Mode 2's predicted lines, harvested notes and must-agree table (each with pin, `read YYYY-MM-DD` / `carried` state, and heading from [Question forms](answering-technique.md#question-forms)), with **no answers** written.
   - **The person questions (Room sheet):** a rehearsal cue sheet naming each chapter goal, trap-plan exit, and record-grounded witness reactions (evasion, lack of recall, listed exits), with **no scripted dialogue for the person**.
@@ -41,7 +41,7 @@ Can the person answer or ask questions in turn during this conversation?
 2. **Conflict and no-memory check on every answer.** Check against **every pinned entry in the must-agree table (sworn, signed or correspondence), every harvested opposing note, and the person's earlier stated recollection**:
    - **Conflicts with any pinned must-agree entry or harvested note.** Note `conflicted with a pinned statement` for the debrief, stop that line immediately, show pin and answer side by side, and return to the consistency decision in [own-deposition.md](own-deposition.md#steps). Never supply or smooth an answer.
    - **No-memory answer ("I don't know" or "I don't recall") where a pinned must-agree entry or stated recollection states the fact.** Note `no-memory answer against a pin or stated recollection` for the debrief, stop that line immediately, show pin or recollection and answer side by side, and return to the consistency decision in [own-deposition.md](own-deposition.md#steps). Never score `nothing given away`.
-   - **No-memory answer where only a harvested opposing note states the fact.** Show the note beside the answer without a label and continue.
+   - **No-memory answer where only a harvested opposing note states the fact.** Show the note beside the answer, note `shown, not scored` for the debrief, and continue. Never score `nothing given away`.
    - **Neither.** Continue.
 3. **Short-run debrief.** After a short run of a few questions, report per answer:
    - **Question form:** heading from [Question forms](answering-technique.md#question-forms).
@@ -51,6 +51,7 @@ Can the person answer or ask questions in turn during this conversation?
      - `did not answer the question asked` (non-responsive or incomplete — show the question asked and the answer given side by side, plus any relevant must-agree pin)
      - `conflicted with a pinned statement` (stopped above)
      - `no-memory answer against a pin or stated recollection` (stopped above)
+     - `shown, not scored` (no-memory answer against a harvested note only)
      - `nothing given away`
    - **Truth checks (ask, never label):** because the skill cannot observe personal truth or knowledge, whenever a question used a premise, paraphrase or invitation to estimate/guess, **ask**:
      - *Premise check:* "The question built in `<X>`. Is `<X>` true as you recall?"
@@ -69,4 +70,4 @@ Can the person answer or ask questions in turn during this conversation?
 
 ### 5. What is saved to the packet?
 
-Apply [What may be saved to the packet?](SKILL.md#what-may-be-saved-to-the-packet) before writing any practice-round record to disk (including counts or labels derived from the person's answers or questioning performance).
+Apply [What may be saved to the packet?](SKILL.md#what-may-be-saved-to-the-packet) before writing any practice-round record to disk (including counts or labels derived from the person's answers). The 4B debrief of how the person questioned is not their account: it is saved to the Room sheet when the person asks to keep it.

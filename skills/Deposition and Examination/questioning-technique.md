@@ -4,7 +4,7 @@ Loaded by [take-a-deposition.md](take-a-deposition.md#steps) before question row
 
 ## Binding limit
 
-**For the questioner:** build traps only from the witness's own words, their side's documents, and pinned facts. Never misstate the record, describe a document as saying what it does not say, or ask a question without a record basis, a stated exploratory reason (deposition), or — at a hearing or trial — a neutral, non-leading question asserting no unpinned fact whose every possible answer is harmless. Never badger; keep a steady, plain, matter-of-fact tone without sarcasm or anger. A trap needing any of those is not used.
+**For the questioner:** build traps only from the witness's own words, their side's documents, and pinned facts. Never misstate the record, describe a document as saying what it does not say, or ask a question without a record basis, a stated exploratory reason (deposition), or — at a hearing or trial — a neutral, non-leading question asserting no unpinned fact whose every possible answer is harmless, or an open, non-leading direct-examination question to a witness the person calls, asserting no fact (`Witness account (no record pin)`). Never badger; keep a steady, plain, matter-of-fact tone without sarcasm or anger. A trap needing any of those is not used.
 
 Where a method meets a rule, point to the matching row in [rule-topics.md](rule-topics.md) and apply [SKILL.md](SKILL.md#what-dates-and-rules-govern-this-examination).
 
@@ -155,6 +155,6 @@ Write one trap plan in the packet's Working record appendix for every planned co
 | Crediting the kind of record | Before-showing questions crediting the class of record (`Credit the source before using it`, stage one; records/absence rows) |
 | Exhibit drill and confrontation | Exhibit drill with specific facts at step (f) (`Questions before the document, then the exhibit drill`) and single-fact confrontation question(s) (prior-statement, hearsay-exclusion, completeness, authentication rows) |
 | Stop point | Last pinned fact marked **Stop — do not ask the question too many** (`One fact per question, and no conclusions`), plus one-sentence bench point |
-| Explanation at deposition | `taken and locked at the deposition` (Mode 3 `lock in at deposition`: ask, exhaust via `The funnel`, lock), `held` (`split`, `hold for trial`, `held: <rule>`, or trial cross: stop without asking why), or `pending Mode 3` |
-| Save-or-show outcome | Mode 3 outcome (`lock in at deposition`, `hold for trial`, `split`) naming held step(s) stamped `HELD: do not ask at the deposition` and rest asked, `held: <rule>` (rows `not ready for the room: <rule>`), or `pending Mode 3` (`not ready for the room: pending Mode 3`) |
+| Explanation at deposition | `taken and locked at the deposition` (Mode 3 `lock in at deposition`: ask, exhaust via `The funnel`, lock), `held` (`split`, `hold for trial`, or trial cross: stop without asking why; also `held: <rule>`, noting that if the confrontation is asked while that rule is unread the explanation is asked for, exhausted and locked), or `pending Mode 3` |
+| Save-or-show outcome | Mode 3 outcome (`lock in at deposition`, `hold for trial`, `split`) naming held step(s) stamped `HELD: do not ask at the deposition` and rest asked, `held: <rule>` (rows `decision open: holding waits on <rule>; asking holds nothing back`), or `pending Mode 3` (`not ready for the room: pending Mode 3`) |
 | Door opened on person's side | Outcome and confirming pins (or risk/reshape note) from [take-a-deposition.md](take-a-deposition.md#steps) |
