@@ -3,7 +3,7 @@ name: Discovery
 type: skill
 category: litigation-phase
 description: A prioritized discovery plan, request or response draft, or dispute packet tied to the matter record
-version: 0.3.7
+version: 0.3.8
 gaps:
   - verified discovery limits, deadlines, objections, privilege rules, and supplementation requirements
   - detailed discovery sequencing, dispute, production, and preservation guidance
@@ -13,7 +13,7 @@ gaps:
 
 ## Context
 
-Use for what to request, how to plan discovery, responding to discovery, or preparing a discovery dispute for the person's own matter. An evidence-to-element chart or motion goes through Claim Chart or Motions Practice. Work on the person's own matter, under Legal's Standing constraint. Stop matter-specific assistance for requests to act for or advise someone else. Present procedural information and evidence-based options for the person to decide. The person reviews and signs any document and makes any filing, service, or transmission decision.
+Use for what to request, how to plan discovery, responding to discovery, or preparing a discovery dispute for the person's own matter. Route a deposition outline or preparation for the person's own testimony to Deposition and Examination, and an evidence-to-element chart or motion to Claim Chart or Motions Practice. Work on the person's own matter, under Legal's Standing constraint. Stop matter-specific assistance for requests to act for or advise someone else. Present procedural information and evidence-based options for the person to decide. The person reviews and signs any document and makes any filing, service, or transmission decision.
 
 Classifier seam: none.
 
@@ -61,7 +61,7 @@ If Employment Law applies, identify records and custodians at risk, including pe
 
 Record the other side's responses, disclosures and productions through Maintain Matter File's [**Discovery received** operation](../Maintain%20Matter%20File/SKILL.md#which-matter-record-needs-attention), and requests served on the person through its **Service confirmed** operation, before planning a response or a dispute.
 
-- **Plan or add a request.** Link each item to a claim element, defense, disputed fact or evidence gap. Classify it as an interrogatory (written question), document request (production of documents or things), request for admission (narrowing issues), deposition (oral examination), or third-party subpoena. Record what is needed, category, reason, source, identification date and priority. Compare cost, burden, timing and less costly ways to obtain it, and sequence the requests against the verified limits. Show the proposals to the person, then send the items and their confirmation status to Maintain Matter File’s **Discovery queue** operation. Include its read-back or pending entries in the packet.
+- **Plan or add a request.** Link each item to a claim element, defense, disputed fact or evidence gap. Classify it as an interrogatory (written question), document request (production of documents or things), request for admission (narrowing issues), deposition (oral examination), or third-party subpoena. Record what is needed, category, reason, source, identification date and priority. Compare cost, burden, timing and less costly ways to obtain it, and sequence the requests against the verified limits. For an organization's deposition, get the list of matters for examination from [Deposition and Examination](../Deposition%20and%20Examination/SKILL.md) before drafting its notice; an individual witness's notice waits on nothing there. Draft the served notice or subpoena here. Show the proposals to the person, then send the items and their confirmation status to Maintain Matter File’s **Discovery queue** operation. Include its read-back or pending entries in the packet.
 - **Respond.** Inventory each item and its service date. For each request, state proposed response, source material, production status and any objection, privilege, log or supplementation issue. Verify what can be asserted, how to assert it, and when to supplement under the controlling sources. Log missing material and hold unsupported objections or claims of privilege. Do not represent a withheld item as produced.
 - **Resolve a dispute.** Identify the request, response, deficiency, record of attempts to resolve it and relief sought. Determine and document the current meet-and-confer requirement before a discovery motion. If required and still open, prepare conferral first. If verified complete, inapplicable or excepted under the governing rule, pass the requested motion and supporting record to Motions Practice for its procedure gate and Draft Motion handoff. If no motion was requested, state that available route in the packet. If authority or facts are unresolved, hold the motion. Research the available procedure and deadlines for motions to compel, protective orders and sanctions. Record any dispute-related deadlines and preservation risks.
 - **Production and preservation inventory.** Use the organization and preservation checks below to build a linked inventory, deadlines and open decisions. Keep material with unresolved privilege or protective-order questions out of any service set.

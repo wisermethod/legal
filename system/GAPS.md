@@ -50,6 +50,11 @@ The typed files own these coverage limits and the conditions that hold work. Cou
 
 - An element list with missing or unverified governing authority is held until that authority can be checked.
 
+### [Deposition and Examination](../skills/Deposition%20and%20Examination/SKILL.md)
+
+- verified forum deposition procedure, including notice, organization designees, duration, objections and instructions not to answer, transcript review and correction, and hearing or trial use
+- verified witness examination evidence rules, including form and scope of direct and cross, prior-statement impeachment, foundation, and hearsay
+
 ### [Discovery](../skills/Discovery/SKILL.md)
 
 - verified discovery limits, deadlines, objections, privilege rules, and supplementation requirements

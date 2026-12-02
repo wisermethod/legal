@@ -3,7 +3,7 @@ name: Trial Preparation
 type: skill
 category: litigation-phase
 description: A trial readiness packet with the schedule, binder map, witness and exhibit preparation, and preservation checks
-version: 0.3.4
+version: 0.3.5
 gaps:
   - verified pretrial disclosure, trial procedure, evidence, post-trial motion, and appeal requirements
 ---
@@ -12,7 +12,7 @@ gaps:
 
 ## Context
 
-Use to prepare a trial binder, pretrial materials, courtroom preparation notes, or tracking of judgment and post-trial deadlines. Route motion procedure to Motions Practice, drafting a motion to Draft Motion, and a case-wide evaluation to Case Audit. Work on the person's own matter, under Legal's Standing constraint. Stop matter-specific assistance for requests to act for or advise someone else. Present procedural information and evidence-based options for the person to decide. The person reviews and signs any document and makes any filing, service, or transmission decision.
+Use to prepare a trial binder, pretrial materials, courtroom preparation notes, or tracking of judgment and post-trial deadlines. Route witness questioning and examination outlines to Deposition and Examination, motion procedure to Motions Practice, drafting a motion to Draft Motion, and a case-wide evaluation to Case Audit. Work on the person's own matter, under Legal's Standing constraint. Stop matter-specific assistance for requests to act for or advise someone else. Present procedural information and evidence-based options for the person to decide. The person reviews and signs any document and makes any filing, service, or transmission decision.
 
 Classifier seam: none.
 
@@ -62,15 +62,15 @@ Use Claim Chart for a needed element-to-proof map and pass through a requested p
 |---|---|
 | Pleadings | Operative pleadings, key rulings, disputed issues and relief. |
 | Exhibits | Indexed and tabbed exhibits, source and claim or issue links, foundation and authentication, verified pre-marking and exchange requirements, and technology or visual aid checks. |
-| Witnesses | Witness list, record-supported direct and cross-examination outlines, and an outline for the person's own testimony where relevant. Record disclosure, availability and unresolved evidentiary issues. |
+| Witnesses | Witness list and links to the direct, cross and own-testimony outlines produced by [Deposition and Examination](../Deposition%20and%20Examination/SKILL.md); where no outlines exist yet, run [Deposition and Examination](../Deposition%20and%20Examination/SKILL.md) to produce them. Record disclosure, availability and unresolved evidentiary issues. |
 | Legal | Key cases, statutes and rules, verified proposed jury instructions where applicable, and source links for legal standards and disputed evidence. |
 
-For each section, link available material and note absent or unusable material with its effect. Keep witness preparation grounded in actual records and anticipated questions and gaps.
+For each section, link available material and note absent or unusable material with its effect. Route witness-questioning preparation and anticipated questions to [Deposition and Examination](../Deposition%20and%20Examination/SKILL.md).
 
 ### Which courtroom and post-trial tasks are in scope?
 
 - **Before trial.** Track motions in limine and the specific evidentiary issue. For a requested motion, use Motions Practice and Draft Motion. Check actual exhibits and technology against the court's requirements.
-- **At trial.** Check applicable procedures for voir dire, openings, presenting and introducing evidence, and closing argument. Prepare issue and proof notes and practice prompts grounded in the record. Locate the court's directions on addressing the court, demeanor, permitted objections and how to state them concisely without a speaking objection. Screen any directed verdict or equivalent procedure for the governing rule, terminology and timing before relying on it.
+- **At trial.** Check applicable procedures for voir dire, openings, presenting and introducing evidence, and closing argument. Prepare issue and proof notes and practice prompts grounded in the record; practice for examining a witness or testifying goes to [Deposition and Examination](../Deposition%20and%20Examination/SKILL.md). Locate the court's directions on addressing the court, demeanor, permitted objections and how to state them concisely without a speaking objection. Screen any directed verdict or equivalent procedure for the governing rule, terminology and timing before relying on it.
 - **After trial.** Record entry and notice of judgment, compliance dates, post-trial motion and appeal deadlines and what must be preserved. Check the court's terminology and requirements for JNOV or its equivalent, and verify any effect on appeal deadlines. Route a requested motion and flag appellate or complex procedure for attorney consultation. Keep judgment and rulings linked to the record.
 - **Unclear stage or request.** Ask for the setting or decision and what the person wants prepared. Continue assembling supported binder sections.
 

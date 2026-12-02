@@ -25,6 +25,7 @@ For a result a skill will deliver to the person, apply [Owner review](../experts
 | Skill | Description | Owner |
 |---|---|---|
 | `Case Audit/SKILL.md` | A full case audit with documented coverage of claims, facts, arguments, evidence, opposition, trajectory, and follow-up | Litigation Counsel |
+| `Deposition and Examination/SKILL.md` | An examination packet with record-pinned deposition outlines, preparation for the person's own testimony, save-or-show analysis, trial direct and cross-examination outlines, or a practice round | Litigation Counsel |
 | `Discovery/SKILL.md` | A prioritized discovery plan, request or response draft, or dispute packet tied to the matter record | Litigation Counsel |
 | `Motions Practice/SKILL.md` | A motion or opposition preparation packet with conferral, briefing deadlines, local requirements, and a pre-filing verdict | Litigation Counsel |
 | `Pleadings/SKILL.md` | A matter-specific complaint, answer, or amendment drafting packet with a service and pre-filing checklist | Litigation Counsel |

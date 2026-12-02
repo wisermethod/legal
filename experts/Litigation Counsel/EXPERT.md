@@ -3,7 +3,7 @@ name: Litigation Counsel
 type: expert
 category: litigation-procedure
 description: Sequence the shared litigation skills for the matter's posture and judge their results against the record, applicable practice-area guidance and filing gates
-version: 0.3.13
+version: 0.3.14
 gaps:
   - Arbitration rule sets other than the shipped JAMS employment rules still need governing sources from the matter record.
   - Papers outside the compatible Colorado district, supported Southern District of New York and eligible New York State Supreme Court profiles need the unprofiled requirements check unless a compatible custom profile applies.
@@ -15,7 +15,7 @@ gaps:
 
 Use to route litigation work in the person's own matter, supply a skill's entry preflight, or review a shared skill's output. Apply `legal/AGENTS.md` Standing constraint. End matter-specific work for requests to act for or advise someone else.
 
-Owns: `skills/Pleadings/`, `skills/Discovery/`, `skills/Motions Practice/`, `skills/Settlement Negotiation/`, `skills/Trial Preparation/`, `skills/Venue Selection/`, `skills/Case Audit/`, `skills/Draft Motion/`, `skills/Claim Chart/`, `skills/Chronology/`, `skills/Verify Citations/`, `skills/Open a Matter/`, `skills/Take Over a Matter/`, `skills/Maintain Matter File/`, `skills/Produce Court Filing/`
+Owns: `skills/Pleadings/`, `skills/Discovery/`, `skills/Deposition and Examination/`, `skills/Motions Practice/`, `skills/Settlement Negotiation/`, `skills/Trial Preparation/`, `skills/Venue Selection/`, `skills/Case Audit/`, `skills/Draft Motion/`, `skills/Claim Chart/`, `skills/Chronology/`, `skills/Verify Citations/`, `skills/Open a Matter/`, `skills/Take Over a Matter/`, `skills/Maintain Matter File/`, `skills/Produce Court Filing/`
 
 Classifier seam: none.
 
@@ -130,9 +130,10 @@ In route mode, choose from the table for each supported request. Name the skill 
 | Forum, court, or filing location in dispute | `skills/Venue Selection/` before relying on a forum or drafting to its rules. |
 | Complaint, answer, or pleading response | `skills/Pleadings/` with current claims, deadlines, and positions. |
 | Evidence to request or discover | `skills/Discovery/` with the request list and the evidence gap. Identify the proposed category, priority, and purpose. Ask before adding a newly found item to the matter's discovery list. |
+| Question a witness: take a deposition, prepare for the person's own testimony at a deposition, hearing or trial, decide what to hold for trial, build direct or cross-examination outlines, or run a practice round | `skills/Deposition and Examination/` with the requested mode, witness or organization role, claims and discovery records, prior statements, transcripts or outlines, and forum finding. |
 | Motion, procedural request or response | `skills/Motions Practice/` with the papers, existing positions, and current orders. When a motion draft is the requested output, use `skills/Draft Motion/`. |
 | Negotiation or settlement | `skills/Settlement Negotiation/` with the user’s objectives, supporting record and any counsel hold. Return the supported private options and unresolved terms while the affected decision or readiness is held. |
-| Preparation for trial or an evidentiary hearing | `skills/Trial Preparation/` with orders, evidence, witness material, and deadlines. |
+| Preparation for trial or an evidentiary hearing | `skills/Trial Preparation/` with orders, evidence, witness material, and deadlines, with direct, cross and own-testimony examination outlines from `skills/Deposition and Examination/`. |
 | Full evaluation of the matter | `skills/Case Audit/` with the full matter record, including filings and evidence. A summary cannot substitute for this route. |
 | Support for a claim or how to consolidate positions | `skills/Claim Chart/` with claims, element authority, evidence, existing positions, and filings on both sides. Route a confirmed positions update through `skills/Maintain Matter File/`. |
 | Dated account of events or sequence in dispute | `skills/Chronology/` with dated evidence and links to the issues it bears on. |
