@@ -12,7 +12,7 @@ const PACKS = realpathSync(join(__dirname, 'fixtures', 'packs'));
 const STATE = join(PACKS, 'example-state');
 const ARBITRATION = join(PACKS, 'example-arbitration');
 const COLORADO = join(realpathSync(join(__dirname, '..')), 'packs', 'colorado');
-const TEMPLATE = readFileSync(join(__dirname, '..', '..', '..', 'skills', 'Open a Matter',
+const TEMPLATE = readFileSync(join(__dirname, '..', '..', '..', 'skills', 'open-a-matter',
   'assets', 'matter-template', 'AGENTS.md'), 'utf8');
 
 const COURT = 'Example Trial Court, Sample County, Example State';

@@ -1663,7 +1663,7 @@ pdfTest('a page-only filing cannot build or validate an undersized table without
   assert.equal(checksByName(resultOf(undeclared))['Profile type size'], 'fail');
 });
 
-const skillPath = join(tool, '..', '..', 'skills', 'Produce Court Filing', 'SKILL.md');
+const skillPath = join(tool, '..', '..', 'skills', 'produce-court-filing', 'SKILL.md');
 
 test('unprofiled production discloses unavailable mechanics and continues to preview and approval', () => {
   const skill = readFileSync(skillPath, 'utf8');
