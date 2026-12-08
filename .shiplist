@@ -1,0 +1,30 @@
+# The ship list: what a member's copy of this plugin holds, and what stays in the source.
+#
+# One rule a line, and for each tracked file the LAST matching rule decides.
+#   ship   the file is in the package members install
+#   test   a test or its fixture; it stays, and is laid over the package when the suites prove it
+#   build  it builds or checks the plugin and never runs for a member; it stays
+#   allow  <shipped file> -> <path that stays>: the shipped file names that path and nothing opens it;
+#          the comment line above gives the reason
+# A tracked file no rule matches refuses the package, so a new top-level folder is a decision, not a default.
+
+# The root: the chain, the catalog each app reads, the licence and what a member reads first.
+ship AGENTS.md
+ship CLAUDE.md
+ship LICENSE
+ship README.md
+ship .gitattributes
+ship .gitignore
+ship .claude-plugin/**
+build .shiplist
+
+# The families and what they run on.
+ship connectors/**
+ship experts/**
+ship skills/**
+ship system/**
+ship tools/**
+
+# Tests and their fixtures.
+test **/tests/**
+test **/*.test.js
