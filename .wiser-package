@@ -1,0 +1,10 @@
+{
+  "bases": {
+    "wiser": "6f5623a04b8752a49a5647ae5c6bdc4c633d075a"
+  },
+  "files": 443,
+  "format": 1,
+  "plugin": "legal",
+  "shiplist": "eb03f52758639b3ad6b2dec1c3a1d00ff870c065",
+  "source_commit": "4e5e1fb4f53c59785c1d246b4f6c9724b6a025a8"
+}
